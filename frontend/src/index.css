@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #F9F6EF; --color-sand: #F2EEE5; --color-ink: #2A2823; --color-muted: #6B6961;
+  --color-green: #34695F; --color-clay: #9A5439; --color-ochre: #856328; --color-line: #E3DED2; --color-amber: #F0C36A;
+  --font-sans: Mulish, system-ui, sans-serif; --font-serif: Fraunces, Georgia, serif;
+}
+body { @apply bg-paper text-ink text-sm tabular-nums; }
+h1, h2 { @apply font-serif; }
+h1 { @apply text-2xl; }
+h2 { @apply text-xl mt-8 mb-3; }
+.count { @apply ml-2 rounded-md bg-amber px-2 font-sans text-base font-bold; }
+.btn { @apply rounded-lg px-3 py-1.5 font-semibold bg-green text-white cursor-pointer disabled:opacity-50; }
+.btn-quiet { @apply rounded-lg px-3 py-1.5 font-semibold border border-line bg-white cursor-pointer; }
+.field { @apply w-full rounded-md border border-line bg-white px-3 py-2 mt-1 mb-3; }
+.panel { @apply rounded-xl border border-line bg-white p-4 shadow-sm; }
+th { @apply bg-green text-white text-left font-bold px-3 py-3; }
+tbody tr:nth-child(even) { @apply bg-paper; }
+.btn-row:hover { @apply bg-green border-green text-white; }
+td { @apply border-t border-line px-3 py-3; }
