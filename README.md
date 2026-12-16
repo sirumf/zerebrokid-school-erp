@@ -7,29 +7,33 @@
 - MySQL 8                 # server running and a username and password that can create databases
 
 2. Clone the repository 
-
+```bash
     git clone https://github.com/sirumf/zerebrokid-school-erp.git
     cd zerebrokid-erp
+```
 
 3. Set up the backend
-
+```bash
     cd backend
     npm install
     copy .env.example .env     # Windows
     cp .env.example .env       # Mac or Linux
+```
 - Open .env file and set DB_USER, DB_PASSWORD and JWT_SECRET (any long random string, Ex: zerebrokidschoolerpjwt).
 
 3. Create the database and start the API
-
+```bash
     npm run seed        
     npm start
+```
 - Leave this terminal open.
 
 4. Start the frontend in a second terminal, from the zerebrokid-erp folder
-
+```bash
     cd frontend
     npm install
     npm run dev
+```
 - Open http://localhost:5173
 - Login using the below credentials.
 
